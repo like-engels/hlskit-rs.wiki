@@ -1,5 +1,3 @@
-# 📘 Using HlsKit
-
 HlsKit provides two APIs for video processing workflows:
 
 * A **legacy API** designed for simplicity.
